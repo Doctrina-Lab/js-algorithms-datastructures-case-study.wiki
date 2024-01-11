@@ -1,6 +1,10 @@
-### _"Focus On a Big Picture"_
+## _"Focus On a Big Picture"_
 
 _**Big O Notation** allows to talk formally about how the runtime of an algorithm grows as the input grow._
+
+## Time Complexity
+
+### How can we analyze the runtime of an algorithm as the size of the inputs increases?
 
 Let's count the _number_ of simple operations the computer has to perform!
 
@@ -66,4 +70,38 @@ function printAllPairs(n) {
 }
 
 // COMPLEXITY = O(n^2)
+```
+
+## (Auxiliary) Space Complexity
+
+### How much additional memory do we need to allocate in order to run the code in our algorithm?
+
+* most primitives are constant space
+* String require _O(n)_ space (where _n_ is the string length)
+
+```
+function sum(arr) {
+    let total = 0;
+    for (let i = 0; i < arr.length; i++) {
+        total += arr[i];
+    }
+    return total;
+}
+
+// let total = 0; - one number
+// let i = 0; - another number 
+// COMPLEXITY = O(1) space!
+```
+
+```
+function double(arr) {
+    let newArr = [];
+    for (let i = 0; i < arr.length; i++) {
+        newArr.push(2 * arr[i]);
+    }
+    return newArr;
+}
+
+// newArr growth as arr growth!
+// COMPLEXITY = O(n) space!
 ```
