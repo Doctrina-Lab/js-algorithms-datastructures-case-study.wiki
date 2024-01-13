@@ -105,3 +105,17 @@ function double(arr) {
 // newArr growth as arr growth!
 // COMPLEXITY = O(n) space!
 ```
+
+## Logarithms
+
+### Logarithmic time complexity O(log n) is great!
+
+It's just slightly bigger than O(1).
+
+### Who cares?
+
+Certain searching algorithms have logarithmic time complexity.
+
+Efficient sorting algorithms involve logarithms.
+
+Recursion sometimes involves logarithmic space complexity.
