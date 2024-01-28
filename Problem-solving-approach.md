@@ -6,7 +6,7 @@
 4. Can the outputs be determined from the inputs? In other words, do you have enough information to solve the problem?
 5. How should you label the important pieces of data that are a part of the problem?
 
-`Exercise: Apply these questions to a function that takes two numbers and returns their sum`
+`Exercise: Apply these questions to a function which takes in a string and returns counts of each character in the string`
 
 # 2. Explore concrete examples
 
@@ -19,7 +19,7 @@ Examples also provide sanity checks that your eventual solution works how it sho
 - User stories
 - Unit tests
 
-`Exercise: Explore a function which takes in a string and returns counts of each character in the string`
+`Exercise: Explore the function which takes in a string and returns counts of each character in the string`
 
 # 3. Break it down
 
