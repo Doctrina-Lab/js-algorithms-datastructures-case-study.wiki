@@ -11,3 +11,22 @@ The condition when the recursion ends.
 
 * Base Case
 * Different Input
+
+## Helper Method Recursion
+
+```
+function outer(input){
+    
+    var outerScopedVariable = []
+
+    function helper(helperInput){
+        // modify the outerScopedVariable
+        helper(helperInput--)
+    }
+    
+    helper(input)
+
+    return outerScopedVariable;
+
+}
+```
